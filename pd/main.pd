@@ -1,6 +1,6 @@
 #N canvas 353 230 830 492 12;
 #X obj 561 442 dac~ 1 2;
-#N canvas 827 268 450 481 load 0;
+#N canvas 827 268 450 481 load 1;
 #X obj 45 28 loadbang;
 #X msg 63 203 \; pd dsp 1;
 #X obj 45 52 del 2000;
@@ -44,7 +44,11 @@
 #X obj 78 214 s button-state;
 #X obj 71 42 netreceive -u -b 8001;
 #X obj 110 98 print rawUDP;
+#X obj 67 146 list tosymbol;
+#X obj 175 166 print button;
 #X connect 1 0 2 0;
+#X connect 1 0 3 0;
+#X connect 3 0 4 0;
 #X restore 38 106 pd messages;
 #X connect 2 0 0 0;
 #X connect 2 0 0 1;
