@@ -12,7 +12,7 @@ sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
 button = Button(17, pull_up=True, bounce_time=0.05)
 
 def send_message(value):
-    message = f"button {value}".encode()
+    message = f"button {value};".encode()
     sock.sendto(message, (UDP_IP, UDP_PORT))
     print(f"Sent: button {value}")
 
