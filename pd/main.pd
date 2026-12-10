@@ -65,6 +65,13 @@
 #X obj 72 307 sel 1 0;
 #X msg 68 333 45;
 #X msg 110 335 55;
+#X obj 636 71 r button-state;
+#X obj 636 95 sel 1;
+#X obj 694 158 osc~ 500;
+#X obj 694 182 *~ 0.5;
+#X obj 631 209 vline~;
+#X obj 631 233 *~;
+#X msg 568 160 1 8 \, 0 300 8;
 #X connect 2 0 0 0;
 #X connect 2 0 0 1;
 #X connect 3 0 2 1;
@@ -107,3 +114,10 @@
 #X connect 33 1 35 0;
 #X connect 34 0 17 1;
 #X connect 35 0 17 1;
+#X connect 36 0 37 0;
+#X connect 37 0 42 0;
+#X connect 38 0 39 0;
+#X connect 39 0 41 1;
+#X connect 40 0 41 0;
+#X connect 41 0 2 0;
+#X connect 42 0 40 0;
