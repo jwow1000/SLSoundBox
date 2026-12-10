@@ -40,12 +40,12 @@
 #X obj 227 67 lop~ 2.5;
 #X obj 324 173 fm-op~ 5;
 #X obj 204 203 fm-op~ 1;
-#N canvas 63 93 629 359 messages 0;
+#N canvas 63 93 629 359 messages 1;
 #X obj 78 145 route button;
 #X obj 78 214 s button-state;
 #X obj 114 184 print button-state;
 #X obj 110 98 print UDP;
-#X obj 71 42 netreceive -u 8001;
+#X obj 71 42 netreceive 8001;
 #X connect 0 0 1 0;
 #X connect 0 0 2 0;
 #X connect 4 0 0 0;
