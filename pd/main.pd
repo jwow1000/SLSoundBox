@@ -41,7 +41,7 @@
 #X obj 102 346 sel 1;
 #X obj 103 397 s button-press;
 #X obj 192 123 print what;
-#X obj 71 42 netreceive 8001;
+#X obj 71 42 netreceive -u 8001;
 #X connect 0 0 14 0;
 #X connect 0 1 12 0;
 #X connect 1 0 2 0;
