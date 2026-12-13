@@ -25,7 +25,6 @@ def button_pressed():
 def button_released():
     if not long_press_detected:
         send_button(1)
-        send_button(0)
 
 def button_held():
     global long_press_detected
@@ -41,7 +40,7 @@ def shutdown_pi():
     ])
 
 def send_button(value):
-    message = f"button {value}".encode()
+    message = f"button {value};\n".encode()
     pd_out.sendto(message, (PD_HOST, PD_PORT))
     print(f"Button: {value}")
 
