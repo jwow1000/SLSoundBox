@@ -80,9 +80,16 @@
 #X connect 9 1 3 0;
 #X restore 234 127 pd standard-noise;
 #X obj 480 280 catch~ out;
-#N canvas 150 180 450 300 modes 1;
+#N canvas 150 180 450 300 modes 0;
 #X obj 213 169;
 #X text 268 103 state.txt;
+#X obj 47 151 s mode-select;
+#X obj 59 25 r load-mess1;
+#X obj 59 49 del 1000;
+#X msg 59 73 1;
+#X connect 3 0 4 0;
+#X connect 4 0 5 0;
+#X connect 5 0 2 0;
 #X restore 41 155 pd modes;
 #N canvas 91 122 759 545 chimes 1;
 #X obj 240 490 switch~;
@@ -127,6 +134,7 @@
 #X msg 297 248 50;
 #X obj 345 266 del 3000;
 #X msg 341 292 0;
+#X obj 153 252;
 #X connect 2 0 0 0;
 #X connect 2 0 0 1;
 #X connect 3 0 2 1;
