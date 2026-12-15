@@ -19,7 +19,7 @@
 #X obj 45 217 s \$0-duck;
 #X obj 71 176 s \$0-release;
 #X obj 371 492 vline~;
-#X obj 371 575 outlet~;
+#X obj 369 622 outlet~;
 #X obj 171 320 r \$0-release;
 #X obj 371 336 pack 0 0 0 0, f 48;
 #X obj 196 350 r \$0-rel;
@@ -43,7 +43,7 @@
 #X obj 607 554 i 0;
 #X msg 371 378 1 \$2 0 \, \$4 \$3 \$2;
 #X obj 371 165 t b b b b, f 46;
-#X obj 371 516 *~;
+#X obj 370 577 *~;
 #X obj 418 524 r \$0-vel;
 #X obj 487 455 t b b b;
 #X obj 520 502 del 10;
