@@ -1,0 +1,28 @@
+# Audio files (keep samples out of the repo)
+*.wav
+*.WAV
+*.mp3
+*.MP3
+*.aif
+*.aiff
+*.AIF
+*.AIFF
+*.flac
+*.ogg
+*.oga
+*.opus
+*.m4a
+*.aac
+*.wma
+*.caf
+*.mid
+*.midi
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
