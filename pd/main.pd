@@ -135,10 +135,11 @@
 #X connect 8 0 11 0;
 #X connect 9 0 3 0;
 #X connect 10 1 2 0;
+#X connect 11 0 10 0;
 #X connect 11 1 10 0;
 #X restore 175 69 pd standard-noise;
 #X obj 480 280 catch~ out;
-#N canvas 150 180 813 596 modes 1;
+#N canvas 150 180 813 596 modes 0;
 #X obj 95 564 s mode-select;
 #X obj 59 25 r load-mess1;
 #X obj 59 109 del 1000;
@@ -159,7 +160,7 @@
 #X obj 59 49 t b b b;
 #X obj 364 303 del 400;
 #X obj 105 302 loop-counter 4;
-#X obj 121 276 bng 19 250 50 0 empty empty empty 0 -10 0 12 #fcfcfc #000000 #000000;
+#X obj 107 237 bng 19 250 50 0 empty empty empty 0 -10 0 12 #fcfcfc #000000 #000000;
 #X connect 1 0 17 0;
 #X connect 2 0 6 0;
 #X connect 4 0 3 0;

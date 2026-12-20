@@ -18,6 +18,9 @@
 *.mid
 *.midi
 
+# Local presets
+preset.txt
+
 # macOS
 .DS_Store
 
