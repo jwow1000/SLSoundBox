@@ -305,6 +305,8 @@
 #X connect 20 1 11 0;
 #X connect 21 0 11 0;
 #X restore 136 335 pd comp;
+#X obj 158 213 sel 1;
+#X obj 158 237 del 400;
 #X connect 1 0 2 0;
 #X connect 1 1 2 1;
 #X connect 1 2 2 2;
@@ -314,6 +316,7 @@
 #X connect 4 0 1 0;
 #X connect 5 0 21 0;
 #X connect 5 0 37 0;
+#X connect 5 0 38 0;
 #X connect 6 0 5 0;
 #X connect 6 1 0 0;
 #X connect 7 0 3 0;
@@ -351,6 +354,8 @@
 #X connect 34 0 15 0;
 #X connect 35 0 15 0;
 #X connect 36 0 15 0;
+#X connect 38 0 39 0;
+#X connect 39 0 20 0;
 #X restore 353 70 pd chimes;
 #N canvas 161 158 1198 714 wood-chimes 0;
 #X obj 543 691 switch~;
@@ -467,6 +472,8 @@
 #X connect 24 0 23 0;
 #X connect 24 1 15 0;
 #X restore 136 335 pd comp;
+#X obj 330 324 sel 1;
+#X obj 330 348 del 400;
 #X connect 1 0 2 0;
 #X connect 1 1 2 1;
 #X connect 1 2 2 2;
@@ -476,6 +483,7 @@
 #X connect 4 0 1 0;
 #X connect 5 0 34 0;
 #X connect 5 0 36 0;
+#X connect 5 0 37 0;
 #X connect 6 0 3 0;
 #X connect 6 1 20 0;
 #X connect 6 2 3 2;
@@ -512,6 +520,8 @@
 #X connect 33 0 19 1;
 #X connect 34 0 7 0;
 #X connect 35 0 34 1;
+#X connect 37 0 38 0;
+#X connect 38 0 18 0;
 #X restore 455 69 pd wood-chimes;
 #N canvas 295 325 450 300 field-recording 0;
 #X restore 669 69 pd field-recording;
