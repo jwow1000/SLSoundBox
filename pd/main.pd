@@ -19,7 +19,7 @@
 #X obj 597 348 *~;
 #X obj 597 317 *~ 1;
 #X obj 597 256 r load-mess1;
-#N canvas 63 93 757 565 messages 0;
+#N canvas 185 244 757 565 messages 0;
 #X msg 556 229 connect localhost 8002;
 #X obj 513 279 netsend -u;
 #X obj 454 127 list prepend light;
@@ -36,9 +36,11 @@
 #X obj 447 50 sel 0 100;
 #X obj 447 74 i 100;
 #X obj 491 79 i 0;
+#X obj 358 41 del 1000;
 #X connect 0 0 1 0;
 #X connect 2 0 7 0;
 #X connect 3 0 0 0;
+#X connect 3 0 16 0;
 #X connect 4 0 1 0;
 #X connect 4 0 6 0;
 #X connect 5 0 13 0;
@@ -51,6 +53,7 @@
 #X connect 13 1 15 0;
 #X connect 14 0 2 0;
 #X connect 15 0 2 0;
+#X connect 16 0 14 0;
 #X restore 38 106 pd messages;
 #N canvas 63 93 519 426 button 0;
 #X obj 33 23 r button-state;
